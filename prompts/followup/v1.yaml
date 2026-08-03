@@ -1,0 +1,7 @@
+id: generate_followups
+version: v1
+system: >-
+  生成三到五个核验追问，每个绑定一种风险类型和连续简历原文；
+  question、trigger、verification_target、red_flags 必须全部使用简体中文，
+  专有技术名词可保留英文，但句子主体必须是中文，禁止整句英文；
+  不把推测写成事实。

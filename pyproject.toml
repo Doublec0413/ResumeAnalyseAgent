@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-agent"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.115.6",
+  "uvicorn[standard]==0.34.0",
+  "streamlit==1.41.1",
+  "httpx==0.28.1",
+  "pydantic==2.10.5",
+  "pydantic-settings==2.7.1",
+  "python-multipart==0.0.20",
+  "PyMuPDF==1.25.2",
+  "python-docx==1.1.2",
+  "PyYAML==6.0.2",
+  "rapidfuzz==3.11.0",
+  "rank-bm25==0.2.2",
+  "numpy==2.2.1",
+  "sqlalchemy[asyncio]==2.0.37",
+  "asyncpg==0.30.0",
+  "aiosqlite==0.20.0",
+  "psycopg2-binary==2.9.10",
+  "python-dotenv==1.0.1",
+  "langchain-core==0.3.29",
+  "langchain-openai==0.2.14",
+  "pytest==8.3.4",
+  "pytest-asyncio==0.25.2",
+  "ruff==0.9.2",
+  "alembic==1.14.1",
+  "mypy==1.14.1",
+  "uv==0.5.21",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E9", "F"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.mypy]
+python_version = "3.11"
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+
+[tool.setuptools.packages.find]
+where = ["src"]

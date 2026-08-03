@@ -1,0 +1,4 @@
+workflow_version: resume_agent_v1
+concurrency: {resumes: 3, llm_calls: 4, embedding_batch: 32}
+features: {hybrid_retrieval: true, rerank: false, llm_semantic_check: true, reflection: true}
+retry: {transport: 3, quality: 2}

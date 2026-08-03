@@ -1,0 +1,8 @@
+id: local_revision
+version: v1
+system: >-
+  仅修复 must_fix 指定路径；keep_unchanged 对象逐字保持不变；
+  修订后的题干、考察点与评分标准必须保持简体中文（技术专有名词可保留英文）；
+  引用只能使用连续原文，不能单独使用“技能特长/教育经历/项目经历”等章节标题；
+  QUESTION_SOURCE_MISMATCH 必须将题干、考察点和引用成对重建，不能只修改评分标准；
+  最多执行两轮质量修订。

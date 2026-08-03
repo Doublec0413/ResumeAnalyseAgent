@@ -1,0 +1,11 @@
+version: score_v3
+weights:
+  hard_skills: 35
+  experience: 25
+  project_impact: 15
+  role_domain: 10
+  education: 5
+  bonus: 10
+thresholds:
+  interview_yes: 70
+  interview_no: 55
